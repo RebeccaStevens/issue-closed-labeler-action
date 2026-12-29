@@ -5913,7 +5913,7 @@ __metadata:
     js-yaml: ^4.1.0
     lint-staged: ^13.0.0
     markdownlint-cli: ^0.32.2
-    marked: ^4.0.12
+    marked: ^18.0.0
     prettier: 2.7.1
     rimraf: ^3.0.2
     rollup: ^2.77.2
@@ -6733,7 +6733,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^4.0.10, marked@npm:^4.0.12":
+"marked@npm:^18.0.0":
+  version: 18.4.5
+  resolution: "marked@npm:18.4.5"
+  bin:
+    marked: bin/marked.js
+  checksum: f3cefb36b489d51d74d02db443dec00023f78947eb5a7e89c2178a4aded6fb39afc931438b03475657550226e5431f892e02330ae477e4fbdb7d4a1b9fd75737
+  languageName: node
+  linkType: hard
+
+"marked@npm:^4.0.10":
   version: 4.1.0
   resolution: "marked@npm:4.1.0"
   bin:
